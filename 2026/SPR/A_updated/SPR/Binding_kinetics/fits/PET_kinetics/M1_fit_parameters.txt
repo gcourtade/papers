@@ -1,0 +1,7 @@
+Fitted parameters:
+kon (M-1 s-1): 8669.945765
+koff (s-1): 0.000200
+ki (s-1): 0.000000
+Gamma_max: 0.940488
+transition_time (s): 530.000050
+MSE: 0.001454
